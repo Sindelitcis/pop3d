@@ -54,6 +54,10 @@ Seus filmes nunca saem do seu computador. O app envia apenas estatísticas anôn
 
 [Conta pra gente](https://github.com/Sindelitcis/pop3d/issues): o que aconteceu, o modelo da sua placa de vídeo e do seu óculos.
 
+## Apoie o Pop3D
+
+O Pop3D é grátis. Se ele te ajudou, você pode [me pagar um café](https://ko-fi.com/SEU_USUARIO_KOFI). ☕
+
 ## Este repositório
 
 Aqui ficam o site (`docs/`, publicado em pop3d.quest) e os scripts que o geram (`site/`), além dos
@@ -76,3 +80,5 @@ and shows them in a VR headset.
 **Requirements:** Windows 10 or 11 (64-bit), NVIDIA GeForce RTX 20 series or newer, 15 GB free.
 
 **Download:** [latest release](https://github.com/Sindelitcis/pop3d/releases/latest) · **Website:** https://pop3d.quest
+
+Pop3D is free. If you enjoy it, you can [buy me a coffee](https://ko-fi.com/SEU_USUARIO_KOFI). ☕
