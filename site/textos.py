@@ -87,8 +87,8 @@ PT = {
 
 EN = {
     "html_lang": "en",
-    "titulo": "Pop3D: everything you watch, now in 3D on your VR headset",
-    "descricao": "Movies, shows, travel videos, family photos, YouTube and games: Pop3D turns everything on your computer into real 3D on your VR headset. Free.",
+    "titulo": "Pop3D: free 2D to 3D for your VR headset. Everything you watch, now in 3D",
+    "descricao": "Free 2D to 3D converter for Meta Quest and PC VR: movies, shows, YouTube and games turn into real 3D live on your headset, with AI on your NVIDIA RTX. Exports SBS 3D files too.",
     "nav_magica": "The magic", "nav_onde": "Where it works", "nav_duvidas": "FAQ", "nav_baixar": "Free download",
     "selo": "<b>Free</b> · Meta Quest and PC VR headsets",
     "h1": "Everything you watch,<br><span class=\"grad\">now in 3D.</span>",
